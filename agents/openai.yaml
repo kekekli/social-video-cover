@@ -1,0 +1,3 @@
+interface:
+  display_name: "自媒体视频封面"
+  short_description: "从视频内容找标题和画面，按 A 版设计并导出三种比例的封面"
